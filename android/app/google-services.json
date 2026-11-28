@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "514949730324",
+    "project_id": "mini-48231",
+    "storage_bucket": "mini-48231.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:514949730324:android:fc27ccebbfb773afbfd701",
+        "android_client_info": {
+          "package_name": "com.example.youtube_clone_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "514949730324-lismeh3p0psdgl7cr3jtpkrk98vrerl9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.youtube_clone_app",
+            "certificate_hash": "faa60b31bb8e8e4ea601e059de672929364dc298"
+          }
+        },
+        {
+          "client_id": "514949730324-4uhqj41htdcij01k6s435bbevs7ancsk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEU3gfpwPETEoyG68xqrUTKZJhhGpegeQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "514949730324-4uhqj41htdcij01k6s435bbevs7ancsk.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "514949730324-rf5ejc6l5u4kc3tagsqa1bjdkkldcaje.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.youtubeCloneApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
